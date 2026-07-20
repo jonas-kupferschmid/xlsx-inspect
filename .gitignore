@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.xlsx.tmp
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
